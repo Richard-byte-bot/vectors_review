@@ -843,7 +843,7 @@ function submitChallenge(){
     if(correct){
       // Easy questions restore only a little HP; demanding cross/BEDMAS
       // questions restore substantially more, scaled by their drain factor.
-      const hpGain=Math.round(6+95*Math.pow(1-timeFactor,1.05));
+      const hpGain=Math.round(14+89*Math.pow(1-timeFactor,1.05));
       challengeEnergy=Math.min(100,challengeEnergy+hpGain);
     }else{
       challengeEnergy=Math.max(0,challengeEnergy-3);
